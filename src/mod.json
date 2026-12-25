@@ -1,0 +1,11 @@
+{
+    "geode": ">=4.0.0",
+    "gd": {
+        "android": ">=2.2"
+    },
+    "id": "ilaino342.perfect-frame",
+    "name": "Perfect Frame",
+    "version": "1.0.0",
+    "developer": "ilaino342",
+    "description": "Proyecto experimental de asistencia de timing para Geometry Dash."
+}
